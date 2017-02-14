@@ -18,5 +18,5 @@ Agreement
 - [ ] Sven
 - [ ] Tobi
 - [ ] Daan
-- [ ] Tom
+- [x] Tom
 - [x] Sander 

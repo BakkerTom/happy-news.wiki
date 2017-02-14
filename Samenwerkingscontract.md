@@ -13,3 +13,10 @@ Binnen onze projectgroep hanteren we de volgende regels:
 Calamiteiten:
 
 Er is een calamiteit als iemand zich niet aan de regels houdt. Bij de eerste “Overtreding” gaan we dit bespreken binnen de groep. Als dit hierna blijft voorkomen gaan we het bespreken met de tutor. Als het hierna nog steeds voor problemen zorgt gaan we met de tutor overleggen of de persoon uit de groep zetten een mogelijkheid is.
+
+Agreement
+- [] Sven
+- [] Tobi
+- [] Daan
+- [] Tom
+- [] Sander 

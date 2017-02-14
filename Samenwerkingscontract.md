@@ -1,5 +1,3 @@
-Samenwerkingscontract proftaak happy-news
-
 Binnen onze projectgroep hanteren we de volgende regels:
 
 
@@ -10,11 +8,11 @@ Binnen onze projectgroep hanteren we de volgende regels:
 -	De namen en documentatie in de code doen we in het Engels.
 -	Pauzes zijn flexibel
 
-Calamiteiten:
+## Calamiteiten:
 
 Er is een calamiteit als iemand zich niet aan de regels houdt. Bij de eerste “Overtreding” gaan we dit bespreken binnen de groep. Als dit hierna blijft voorkomen gaan we het bespreken met de tutor. Als het hierna nog steeds voor problemen zorgt gaan we met de tutor overleggen of de persoon uit de groep zetten een mogelijkheid is.
 
-Agreement
+## Agreement
 - [ ] Sven
 - [ ] Tobi
 - [ ] Daan

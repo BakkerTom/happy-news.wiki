@@ -19,4 +19,4 @@ Agreement
 - [ ] Tobi
 - [ ] Daan
 - [ ] Tom
-- [ ] Sander 
+- [x] Sander 

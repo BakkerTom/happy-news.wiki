@@ -17,7 +17,7 @@ Er is een calamiteit als iemand zich niet aan de regels houdt. Bij de eerste “
 
 ## Agreement
 - [x] Sven
-- [ ] Tobi
+- [x] Tobi
 - [X] Daan
 - [x] Tom
 - [x] Sander 

@@ -18,6 +18,6 @@ Er is een calamiteit als iemand zich niet aan de regels houdt. Bij de eerste “
 ## Agreement
 - [x] Sven
 - [ ] Tobi
-- [ ] Daan
+- [X] Daan
 - [x] Tom
 - [x] Sander 

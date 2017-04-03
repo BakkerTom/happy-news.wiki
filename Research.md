@@ -1,6 +1,4 @@
 # Positivity In Texts
-We have done research in order to create a formula which tests a texts positivity.
-
-Our findings are documented in the paper below.
+In the paper below we researched a way to rate a texts positivity based on the words in the text. We have created a formula to guess if a text is positive.
 
 [Determining the positivity of online texts by means of semantic analysis.pdf](https://daantuller.nl/Determining%20the%20positivity%20of%20online%20texts%20by%20means%20of%20semantic%20analysis.pdf)

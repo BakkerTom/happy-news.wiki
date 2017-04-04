@@ -3,4 +3,4 @@ In the paper below we researched a way to rate a texts positivity based on the w
 
 [Determining the positivity of online texts by means of semantic analysis.pdf](https://daantuller.nl/Determining%20the%20positivity%20of%20online%20texts%20by%20means%20of%20semantic%20analysis.pdf)
 
-[Appendix 1](https://daantuller.nl/Appendix 1.xlsx)
+[Appendix 1](https://daantuller.nl/Appendix%201.xlsx)

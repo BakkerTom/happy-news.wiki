@@ -1,2 +1,2 @@
 # Api Documentation
-All Documentation can be found [here](https://happynews-api.svendubbeld.nl/swagger-ui.html).
+All documentation can be found [here](https://happynews-api.svendubbeld.nl/swagger-ui.html).

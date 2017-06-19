@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Last updated: 10-apr-17
+Last updated: 19-jun-17
 
-Happy News operates `https://happynews-api.svendubbeld.nl/`. This page informs you of our policies regarding the collection, use and disclosure of Personal Information we receive from users of the Site. We use your Personal Information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.
+Happy News operates `https://happynews.svendubbeld.nl/`, `https://happynews-api.svendubbeld.nl/`, and `https://happynews-crawler.svendubbeld.nl/`. This page informs you of our policies regarding the collection, use and disclosure of Personal Information we receive from users of the Site. We use your Personal Information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.
 
 ## Information Collection And Use
 

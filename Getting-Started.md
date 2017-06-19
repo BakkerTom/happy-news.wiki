@@ -4,6 +4,7 @@
 
 * `docker-engine >= 1.13.0`
 * `docker-compose >= 1.13.0`
+* Linux
 
 ## Installing Docker
 
@@ -15,6 +16,8 @@ Follow the steps on the [Docker](https://docs.docker.com/engine/installation/) w
 * `cd happy-news/`
 
 ## Configuration
+
+Before deploying the code some configuration values have to be set in the following files:
 
 ### API
 

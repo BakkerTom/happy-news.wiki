@@ -9,3 +9,6 @@ A dump of the database can be obtained from the current maintainers. This can be
 ## Android
 
 The API url in the app has to be changed to the new url. The app has to be redeployed with the new settings. The signing keys can be obtained from the current maintainers.
+
+## Known Issues
+See [Known Issues](Known-Issues).

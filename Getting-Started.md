@@ -76,6 +76,8 @@ extractor:
 
 Run `./update-docker.sh`. This pulls the latest version and updates the running services.
 
+Docker binds to the ports configured in `docker-compose.yml`. If you want to bind these to specific hostnames it is possible to proxy requests using packages like Apache2 or nginx.
+
 ## Building the app
 
 Open the project in Android Studio or IntelliJ IDEA. Go to `Build | Generate Signed APK...` and follow the steps on the screen. Remember the password to the created keystore and key as you will need them later when you create a new version. The generated APK can be uploaded the Play Store.

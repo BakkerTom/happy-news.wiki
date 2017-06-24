@@ -1,5 +1,5 @@
 ## Scrum
-This document will explain our agile method used and the way we work in the Happy News proftaak. It shows our usage of the Scrum method and the tools we use to support this method.
+This page explains our agile method used and the way we work in the Happy News proftaak. It shows our usage of the Scrum method and the tools we use to support this method.
 The project was divided into 4 sprints. Each of these sprints took 4 weeks where we essentially had 1 day per week to work on the project. The 4th week of a sprint contained a sprint demo where we  showcased our app to the product owner. This was followed by a retrospective and a new sprint planning. Here our product owner took control in choosing what stories to tackle in the next sprint. During this planning we discussed with him to create an achievable and meaningful sprint. Every week our tutor would join us for a short meeting where we talked about our progress and process.
 A working day started out with a standup where we discussed what we had done, what we were going to do and what possible roadblocks might be. We captured these standups on video for our tutor to review.
 ## JIRA
